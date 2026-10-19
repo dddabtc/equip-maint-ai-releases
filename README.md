@@ -3,10 +3,17 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.47
+## Current release: poc-v2.16.51
 
-[Download poc-v2.16.47](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.47)
-— includes the database backup reliability fixes for
+[Download poc-v2.16.51](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.51)
+— adds an authorized knowledge-space selector to the knowledge-instance page
+and reuses diagnosis tasks for identical alarm retries after a timeout.
+The graph header also fits narrow mobile screens with long knowledge versions.
+Bulk candidate review automatically splits selections larger than 100, shows
+confirmed progress, and preserves pending selections after a partial failure.
+Accepting candidates adds them to drafts; it does not publish knowledge.
+Existing duplicate records are not automatically deleted. It also retains the
+database backup reliability fixes for
 [issue #1](https://github.com/dddabtc/equip-maint-ai-releases/issues/1).
 Failed automatic backups now respect the configured interval, release SQLite
 handles, clean up owned temporary files, and check available disk space.
