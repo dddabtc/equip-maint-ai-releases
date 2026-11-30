@@ -3,9 +3,13 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.55
+## Current release: poc-v2.16.56
 
-[Download poc-v2.16.55](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.55)
+[Download poc-v2.16.56](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.56)
+
+When you move a diagnosis to Deleted or permanently delete it, the application
+looks up references by diagnosis ID. It also indexes references in legacy
+diagnosis files at startup.
 
 Diagnosis detail pages load faster. Each request reads the selected diagnosis
 and its expert review records, and reuses the report and permission checks
