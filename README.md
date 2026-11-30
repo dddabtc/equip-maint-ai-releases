@@ -3,11 +3,17 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.51
+## Current release: poc-v2.16.53
 
-[Download poc-v2.16.51](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.51)
-— adds an authorized knowledge-space selector to the knowledge-instance page
-and reuses diagnosis tasks for identical alarm retries after a timeout.
+[Download poc-v2.16.53](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.53)
+
+The home page reads the selected page of diagnosis cards first and loads
+filter choices in batches. Background jobs and the knowledge graph make
+fewer repeated reads. On the first start after an upgrade, the application
+rebuilds its home-page query data.
+
+The knowledge-instance page includes an authorized space selector.
+Identical alarm retries after a timeout reuse their diagnosis tasks.
 The graph header also fits narrow mobile screens with long knowledge versions.
 Bulk candidate review automatically splits selections larger than 100, shows
 confirmed progress, and preserves pending selections after a partial failure.
