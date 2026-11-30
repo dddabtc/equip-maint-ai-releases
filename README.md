@@ -3,9 +3,14 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.53
+## Current release: poc-v2.16.54
 
-[Download poc-v2.16.53](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.53)
+[Download poc-v2.16.54](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.54)
+
+The administration page makes fewer repeated queries for organizations,
+knowledge spaces, and diagnosis options. The knowledge graph checks draft
+records using a database index. The application creates the index on startup
+after an upgrade.
 
 The home page reads the selected page of diagnosis cards first and loads
 filter choices in batches. Background jobs and the knowledge graph make
