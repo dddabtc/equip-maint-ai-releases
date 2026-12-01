@@ -3,7 +3,16 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.61
+## Current release: poc-v2.16.62
+
+[Download poc-v2.16.62](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.62)
+
+The Knowledge Graph Workbench loads graph data while the drawing script
+downloads. One response includes the graph, type labels, and the matching
+saved layout. The diagnosis page includes the signed-in account's form
+options on opening.
+
+## 2.16.61
 
 [Download poc-v2.16.61](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.61)
 
