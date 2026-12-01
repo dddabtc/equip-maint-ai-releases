@@ -3,9 +3,12 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.59
+## Current release: poc-v2.16.60
 
-[Download poc-v2.16.59](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.59)
+[Download poc-v2.16.60](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.60)
+
+The knowledge overview card is titled “Knowledge Graph Workbench” in Chinese.
+The card uses the existing space-selection rules.
 
 Relation property settings validate the fields shown for the current selection.
 Opening the graph workbench directly selects a knowledge space the account can
