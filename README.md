@@ -3,9 +3,14 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.57
+## Current release: poc-v2.16.58
 
-[Download poc-v2.16.57](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.57)
+[Download poc-v2.16.58](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.58)
+
+The knowledge overview opens the thermal power graph workbench in the thermal
+power knowledge space. The heading and ontology button match the open space.
+Cancel and close dismiss the new entity, new relation, and property settings
+dialogs. The edit relation form fits narrow screens.
 
 Expert drafting stops when the model output is truncated and shows the reason
 on the diagnosis detail page. A format correction request identifies the fields
