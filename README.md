@@ -3,9 +3,26 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.60
+## Current release: poc-v2.16.61
 
-[Download poc-v2.16.60](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.60)
+[Download poc-v2.16.61](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.61)
+
+The diagnosis form loads options for the current selection first. Organization
+permissions are checked before a diagnosis can be moved to Deleted, restored,
+or permanently deleted.
+
+The Knowledge Graph Workbench shows up to 120 entities on opening. Set the
+limit to 1000 to see the full layout saved in the previous default view.
+The knowledge-instance list updates its highlight and checkboxes when you
+return from the graph view.
+
+Upload cards support adding missing procedure source details, transcribing
+images, and retrying an individual failed extraction fragment. Extraction
+finishes normally when a historical case has only very short fragments.
+The installation package test checks that the first automatic backup has finished before
+checking the manual backup.
+
+## Earlier changes
 
 The knowledge overview card is titled “Knowledge Graph Workbench” in Chinese.
 The card uses the existing space-selection rules.
