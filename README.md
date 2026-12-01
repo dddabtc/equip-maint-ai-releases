@@ -3,14 +3,20 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.58
+## Current release: poc-v2.16.59
 
-[Download poc-v2.16.58](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.58)
+[Download poc-v2.16.59](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.59)
 
-The knowledge overview opens the thermal power graph workbench in the thermal
-power knowledge space. The heading and ontology button match the open space.
-Cancel and close dismiss the new entity, new relation, and property settings
-dialogs. The edit relation form fits narrow screens.
+Relation property settings validate the fields shown for the current selection.
+Opening the graph workbench directly selects a knowledge space the account can
+view. The thermal power overview keeps the current thermal power space when
+opening its workbench.
+
+In a read-only space, the Neo4j sync button is disabled as soon as the page opens.
+The copy link selects the space you are viewing. The workbench heading and
+ontology button match the open space. Cancel and close dismiss the new entity,
+new relation, and property settings dialogs. The edit relation form fits narrow
+screens.
 
 Expert drafting stops when the model output is truncated and shows the reason
 on the diagnosis detail page. A format correction request identifies the fields
