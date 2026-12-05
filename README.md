@@ -3,7 +3,17 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.62
+## Current release: poc-v2.16.63
+
+[Download poc-v2.16.63](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.63)
+
+Open a registered original from an evidence citation in a diagnosis or a
+published expert review. The preview can jump to the cited PDF page, Word
+paragraph or table cell, or Excel worksheet and row. Readers with source
+access can download the original after the application verifies its file hash.
+Some report fields may still contain excerpts from restricted files.
+
+## 2.16.62
 
 [Download poc-v2.16.62](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.62)
 
