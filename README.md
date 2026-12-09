@@ -3,7 +3,18 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.63
+## Current release: poc-v2.16.64
+
+[Download poc-v2.16.64](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.64)
+
+Evidence previews use the saved page or paragraph when available. For older
+citations, the preview can find a unique match for the quoted text in the
+registered original. Word documents with headers, footers, or similar content
+use only their saved positions. The page reports when the location is unavailable.
+Field notes entered during upload are labeled separately from text in the
+attachment. Reading old reports does not rewrite them.
+
+## 2.16.63
 
 [Download poc-v2.16.63](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.63)
 
