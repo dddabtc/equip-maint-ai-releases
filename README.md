@@ -14,7 +14,8 @@ pages now reuse previously checked knowledge versions where possible. Source
 access is still checked against current permissions.
 
 Finish pending expert tasks and back up the runtime data and configuration
-before upgrading.
+before upgrading. Choose the archive for your operating system and processor,
+and verify it with the matching `.sha256` file or `SHA256SUMS.txt`.
 
 ## 2.16.64
 
