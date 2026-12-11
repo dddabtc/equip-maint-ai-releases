@@ -3,7 +3,20 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.64
+## Current release: poc-v2.16.65
+
+[Download poc-v2.16.65](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.65)
+
+For Word citations without a saved location, the preview checks readable
+headers, footers, notes, and comments for duplicate matches. It jumps to a paragraph or table only if
+the quoted text occurs once and the match is in the body. Diagnosis detail
+pages now reuse previously checked knowledge versions where possible. Source
+access is still checked against current permissions.
+
+Finish pending expert tasks and back up the runtime data and configuration
+before upgrading.
+
+## 2.16.64
 
 [Download poc-v2.16.64](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.64)
 
