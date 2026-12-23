@@ -3,7 +3,25 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.65
+## Current release: poc-v2.16.66
+
+[Download poc-v2.16.66](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.66)
+
+When a reader may use a knowledge space but not view it, inspection advice,
+handling actions, safety notices, and published expert-opinion text in a
+diagnosis result are no longer emptied or cut short. Source excerpts and the
+original files stay hidden under the same permissions. Nodes in the provenance
+tree that are computed by the system are no longer blanked either. Reports
+saved earlier do not need to be rebuilt. One known gap remains: the top-level
+safety_alerts field of the old report format is not permission-projected and
+can still be empty for such readers; the current web pages, Word export, and
+the other systems do not read it.
+
+Finish pending expert tasks and back up the runtime data and configuration
+before upgrading. Choose the archive for your operating system and processor,
+and verify it with the matching `.sha256` file or `SHA256SUMS.txt`.
+
+## 2.16.65
 
 [Download poc-v2.16.65](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.65)
 
