@@ -3,7 +3,28 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.66
+## Current release: poc-v2.16.67
+
+[Download poc-v2.16.67](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.67)
+
+Expert review can use MiniMax-M4 for drafting and review, at its default low
+reasoning effort. The Chinese safety check on expert drafts no longer rejects a
+small set of fixed, harmless observation sentences as live actions; all other
+decisions are unchanged. The whole-report review now separates blocking issues
+from minor ones: any safety failure still blocks publication, while minor
+wording issues are published with a review note appended. A plan-quota gate
+queues new expert reviews when five-hour usage reaches 60% or weekly usage
+reaches 70%, and ends them if they have not started after 24 hours. Duplicate
+reviews for the same equipment are skipped. Known limits: a revised draft can
+still drop correct content from the previous draft, and the replay sample of
+historical tasks is too small to give a pass rate.
+
+Finish pending expert tasks and back up the runtime data and configuration
+before upgrading. The prompt version changed, so expert tasks started on an
+older version cannot be resumed. Choose the archive for your operating system
+and processor, and verify it with the matching `.sha256` file or `SHA256SUMS.txt`.
+
+## 2.16.66
 
 [Download poc-v2.16.66](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.66)
 
