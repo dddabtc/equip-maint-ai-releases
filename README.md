@@ -3,7 +3,39 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.67
+## Current release: poc-v2.16.68
+
+[Download poc-v2.16.68](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.68)
+
+From the second round on, the expert-review check receives the previous
+round's draft and comments, first confirms that earlier problems were fixed,
+then compares the changed items. Minor wording issues, problems that were
+already in the earlier draft but not raised, safety checks that name no
+hazard, and case reasons that write an unknown dimension as "different" no
+longer block publication; unblocked comments are listed in a review note. Any
+concrete hazard, and any comment that contradicts the evidence, still blocks.
+The default is now at most 5 review rounds, 60 model calls and 3000 seconds
+per task; systems that already saved their settings must change these three
+values by hand. If the last round still has blocking comments but none is a
+hazard or contradicts the evidence, the opinion is published with the open
+gaps stated at the top. Every expert opinion now starts with a fixed
+sentence, printed by the program rather than written by the model: if smoke,
+fire, a severe leak, or a rapid rise in temperature or current is found,
+stop the machine immediately according to the site procedure without waiting
+for a permit or approval. In the JSON it is `expert_assessment.safety_notice`;
+older opinions carry it when read again. A failed call to the monthly-plan
+MiniMax-M4 endpoint is resent once after 30 seconds. Known limits: only six
+real-task trials were run (three published), so no pass rate is claimed; do
+not roll back directly to 2.16.67 after an opinion with open gaps has been
+published, because the older version prints gaps as "no effect on the
+conclusion".
+
+Finish pending expert tasks and back up the runtime data and configuration
+before upgrading. The prompt version changed, so expert tasks started on an
+older version cannot be resumed. Choose the archive for your operating system
+and processor, and verify it with the matching `.sha256` file or `SHA256SUMS.txt`.
+
+## 2.16.67
 
 [Download poc-v2.16.67](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.67)
 
