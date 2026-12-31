@@ -3,7 +3,33 @@
 This public repository contains only verified, portable installation archives
 and SHA-256 checksums. The application source repository remains private.
 
-## Current release: poc-v2.16.68
+## Current release: poc-v2.16.69
+
+[Download poc-v2.16.69](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.69)
+
+A historical case whose diagnosis field does not describe a fault is no longer
+used as a diagnosis of the current equipment; the case itself is still listed.
+Diagnosis requests for centrifugal pumps (`pump/centrifugal`,
+`centrifugal_pump`) are accepted as ordinary pumps with an unverified
+structure. An expert-review task can carry a `priority` number from 0 to
+1000000; larger numbers run first. When a single velocity-spectrum peak,
+converted to an effective value, is already above every velocity alarm limit
+of the same measuring point, the program prints a second fixed sentence under
+the stop-the-machine notice: check for a mechanical fault even if the overall
+value or the measurement is in doubt. In the JSON it is
+`expert_assessment.spectrum_notice`; older opinions carry it when read again.
+If the last review round leaves only comments that name no hazard but mention
+a safety topic, one more revision and review is run; the safety rules
+themselves are not relaxed. Empty fields the program does not know are dropped
+instead of failing the task, and a draft that fails the program checks can be
+rewritten twice per round instead of once.
+
+Finish pending expert tasks and back up the runtime data and configuration
+before upgrading. The prompt version changed, so expert tasks started on an
+older version cannot be resumed. Choose the archive for your operating system
+and processor, and verify it with the matching `.sha256` file or `SHA256SUMS.txt`.
+
+## 2.16.68
 
 [Download poc-v2.16.68](https://github.com/dddabtc/equip-maint-ai-releases/releases/tag/poc-v2.16.68)
 
